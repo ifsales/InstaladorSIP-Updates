@@ -1,12 +1,13 @@
 {
-    "versao":  "1.0.2",
-    "titulo":  "Instalador SIP 1.0.2",
+    "versao":  "1.0.3",
+    "titulo":  "Instalador SIP 1.0.3",
     "arquivo":  "InstaladorSIP.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.0.2/InstaladorSIP.exe",
-    "sha256":  "0a5d86d62843d09f431a18992c9c935fee0bf1bffd29eaf731f6bc8320677155",
+    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.0.3/InstaladorSIP.exe",
+    "sha256":  "20ea13a2eeae2bb91cc3cba2cf6e14551791054db53e35f023e52a760cf62ffd",
     "tamanho":  6445568,
     "data":  "2026-12-18",
     "descricao":  [
+                      "O instalador aparece na barra de tarefas do Windows",
                       "SIP 7: corrigido o erro \"Uma solicitação de redirecionamento transformará uma conexão não segura em segura\" no download da Fiorilli"
                   ]
 }
