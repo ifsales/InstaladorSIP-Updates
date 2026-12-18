@@ -1,14 +1,14 @@
 {
-    "versao":  "1.2.0",
-    "titulo":  "Instalador SIP 1.2.0",
+    "versao":  "1.2.1",
+    "titulo":  "Instalador SIP 1.2.1",
     "arquivo":  "InstaladorSIP.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.2.0/InstaladorSIP.exe",
-    "sha256":  "b06adba270f9503095f935a7e388d76bdee94247092ee3dbc09476f7d6d4e64a",
-    "tamanho":  7062528,
+    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.2.1/InstaladorSIP.exe",
+    "sha256":  "7a7917560d36d53381aa262ef7d45303191394f9c02cb86aec64f9c4a103518a",
+    "tamanho":  7075328,
     "data":  "2026-12-18",
     "descricao":  [
-                      "Conversor para várias entidades de uma vez (PM, CM, PREV): cada banco com o serviço, a porta e a pasta do SIP Web dele",
-                      "Tudo é configurado antes, e a conversão só começa com todas as entidades prontas e sem conflito",
-                      "O conversor e a sugestão de portas abrem na hora (antes levavam mais de 20 segundos)"
+                      "SIP 7: quando o servidor principal da Fiorilli não responde, baixa pelo segundo (fiorilli.inf.br)",
+                      "O servidor que respondeu passa a ser usado primeiro, sem esperar de novo a cada arquivo",
+                      "Download que cai no meio continua de onde parou, em vez de falhar"
                   ]
 }
