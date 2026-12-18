@@ -1,14 +1,14 @@
 {
-    "versao":  "1.3.1",
-    "titulo":  "Instalador SIP 1.3.1",
+    "versao":  "1.3.2",
+    "titulo":  "Instalador SIP 1.3.2",
     "arquivo":  "InstaladorSIP.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.3.1/InstaladorSIP.exe",
-    "sha256":  "76bc9104978cfe56755cd989c9663ec69bceef85445f5d9fe53b53e54eea6a61",
-    "tamanho":  7088128,
+    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.3.2/InstaladorSIP.exe",
+    "sha256":  "5f225b016265dec427a2db44590faabe77d5d63f64e3910bdd0429ba6464033a",
+    "tamanho":  7093760,
     "data":  "2026-12-18",
     "descricao":  [
-                      "Corrigida a falha \"O SIP7.exe não chegou à pasta\" na instalação do SIP 7",
-                      "O baixador da Fiorilli, que abria no fim e disputava os mesmos arquivos, é fechado durante toda a etapa",
-                      "Arquivo preso por instantes não derruba mais a atualização: o instalador espera até 10 segundos"
+                      "Pasta do Firebird sem serviço registrado não para mais a instalação nem a conversão: é renomeada e guardada",
+                      "Corrigido: o conversor podia apagar uma pasta do Firebird 5 que já existia quando a instalação dele falhava",
+                      "Com banco dentro ou em uso, a pasta não é tocada e o instalador explica o que fazer"
                   ]
 }
