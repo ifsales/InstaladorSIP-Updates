@@ -1,14 +1,14 @@
 {
-    "versao":  "1.2.1",
-    "titulo":  "Instalador SIP 1.2.1",
+    "versao":  "1.3.0",
+    "titulo":  "Instalador SIP 1.3.0",
     "arquivo":  "InstaladorSIP.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.2.1/InstaladorSIP.exe",
-    "sha256":  "7a7917560d36d53381aa262ef7d45303191394f9c02cb86aec64f9c4a103518a",
-    "tamanho":  7075328,
+    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.3.0/InstaladorSIP.exe",
+    "sha256":  "56c8447c0096e81e103537939960b97ec8637cfd056ed90f25ef6f555e9d5aa3",
+    "tamanho":  7087104,
     "data":  "2026-12-18",
     "descricao":  [
-                      "SIP 7: quando o servidor principal da Fiorilli não responde, baixa pelo segundo (fiorilli.inf.br)",
-                      "O servidor que respondeu passa a ser usado primeiro, sem esperar de novo a cada arquivo",
-                      "Download que cai no meio continua de onde parou, em vez de falhar"
+                      "Mais de um SIP 7 no mesmo computador: agora dá para escolher a pasta (ex.: SIP_7_PM e SIP_7_CM)",
+                      "Cada SIP 7 tem o próprio banco e atalhos com o nome da entidade, sem mexer no que já existe",
+                      "Avisa antes de trocar o banco de um SIP 7 que já está em uso"
                   ]
 }
