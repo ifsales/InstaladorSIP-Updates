@@ -1,14 +1,16 @@
 {
-    "versao":  "1.3.2",
-    "titulo":  "Instalador SIP 1.3.2",
+    "versao":  "1.3.3",
+    "titulo":  "Instalador SIP 1.3.3",
     "arquivo":  "InstaladorSIP.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.3.2/InstaladorSIP.exe",
-    "sha256":  "5f225b016265dec427a2db44590faabe77d5d63f64e3910bdd0429ba6464033a",
-    "tamanho":  7093760,
+    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.3.3/InstaladorSIP.exe",
+    "sha256":  "9348eab96b586d76b1792c0bceaf4def47c4887cb700823c6967e3fb24c44872",
+    "tamanho":  7102976,
     "data":  "2026-12-18",
     "descricao":  [
-                      "Pasta do Firebird sem serviço registrado não para mais a instalação nem a conversão: é renomeada e guardada",
-                      "Corrigido: o conversor podia apagar uma pasta do Firebird 5 que já existia quando a instalação dele falhava",
-                      "Com banco dentro ou em uso, a pasta não é tocada e o instalador explica o que fazer"
+                      "Corrigido: o módulo webpki apagava a pasta do SIP 7 durante a instalação (\"O SIP7.exe não chegou à pasta\")",
+                      "SIP Web único do computador fica em wildfly-26.0.1.Final, sem nome no fim; o nome só é pedido quando há outra instalação",
+                      "Com mais de uma entidade, o nome vai no fim da pasta: wildfly-26.0.1.Final_PM (antes era sipweb_PM)",
+                      "Porta 5661 por padrão e campo Offset, que desloca todas as portas do servidor: offset 1 atende na 5662",
+                      "Corrigido: instalado em outra pasta, o WildFly criava também a pasta padrão, só com o log"
                   ]
 }
