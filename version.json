@@ -1,15 +1,14 @@
 {
-    "versao":  "1.0.4",
-    "titulo":  "Instalador SIP 1.0.4",
+    "versao":  "1.1.0",
+    "titulo":  "Instalador SIP 1.1.0",
     "arquivo":  "InstaladorSIP.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.0.4/InstaladorSIP.exe",
-    "sha256":  "5a7e45dcc122be934cb9b5a0b00a52f9873e3a5cb083a314cd08af6acc32a044",
-    "tamanho":  6453248,
+    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.1.0/InstaladorSIP.exe",
+    "sha256":  "d79da64284d02dc1ed3af80f2758b6f8d119d33c03a517aa5872143bad6002d4",
+    "tamanho":  6739456,
     "data":  "2026-12-18",
     "descricao":  [
-                      "SIP 7: não depende mais de dois arquivos que saíram do site da Fiorilli, nem tenta instalar outro Firebird",
-                      "Instalador Java: instalado em segundo plano, sem abrir a pergunta de atualização no meio da instalação",
-                      "Servidor da Fiorilli fora do ar: o SIP 7 e o SIP Web avisam antes de instalar, em vez de parar no meio",
-                      "SIP 7.5: não fica mais parado em \"Ativando POOL\""
+                      "Novo: conversor do Firebird 2.5 para o 5, sem reinstalar o SIP (link no painel da esquerda)",
+                      "A base original nunca é apagada: fica guardada como \"_anterior_\", e tudo é conferido antes de trocar",
+                      "O Firebird 2.5 só sai se você pedir, e o conversor avisa quando outros sistemas (SCPI, SED) ainda usam ele"
                   ]
 }
