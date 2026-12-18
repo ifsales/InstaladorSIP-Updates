@@ -1,14 +1,14 @@
 {
-    "versao":  "1.1.0",
-    "titulo":  "Instalador SIP 1.1.0",
+    "versao":  "1.2.0",
+    "titulo":  "Instalador SIP 1.2.0",
     "arquivo":  "InstaladorSIP.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.1.0/InstaladorSIP.exe",
-    "sha256":  "d79da64284d02dc1ed3af80f2758b6f8d119d33c03a517aa5872143bad6002d4",
-    "tamanho":  6739456,
+    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.2.0/InstaladorSIP.exe",
+    "sha256":  "b06adba270f9503095f935a7e388d76bdee94247092ee3dbc09476f7d6d4e64a",
+    "tamanho":  7062528,
     "data":  "2026-12-18",
     "descricao":  [
-                      "Novo: conversor do Firebird 2.5 para o 5, sem reinstalar o SIP (link no painel da esquerda)",
-                      "A base original nunca é apagada: fica guardada como \"_anterior_\", e tudo é conferido antes de trocar",
-                      "O Firebird 2.5 só sai se você pedir, e o conversor avisa quando outros sistemas (SCPI, SED) ainda usam ele"
+                      "Conversor para várias entidades de uma vez (PM, CM, PREV): cada banco com o serviço, a porta e a pasta do SIP Web dele",
+                      "Tudo é configurado antes, e a conversão só começa com todas as entidades prontas e sem conflito",
+                      "O conversor e a sugestão de portas abrem na hora (antes levavam mais de 20 segundos)"
                   ]
 }
