@@ -1,15 +1,13 @@
 {
-    "versao":  "1.0.0",
-    "titulo":  "Instalador SIP 1.0.0",
+    "versao":  "1.0.1",
+    "titulo":  "Instalador SIP 1.0.1",
     "arquivo":  "InstaladorSIP.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.0.0/InstaladorSIP.exe",
-    "sha256":  "bbf7e733c6e53958e8d529bf8be58aa49ef83f4447b9373d9999f25514a5ff17",
-    "tamanho":  6442496,
-    "data":  "2026-12-17",
+    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.0.1/InstaladorSIP.exe",
+    "sha256":  "b37e0cc3d0565e64caa3a32f5287cc954f395b412ad46a4873ee8a9b0cc00cbb",
+    "tamanho":  6445056,
+    "data":  "2026-12-18",
     "descricao":  [
-                      "Escolha entre Firebird 5.0.4 e 2.5.9",
-                      "SIP Web completo, com o serviço rodando: WildFly no Firebird 5 e JBoss no 2.5",
-                      "Nome do serviço e porta definidos na tela para o Firebird, o SIP Web e o SIP 7.5",
-                      "O instalador se atualiza sozinho pelo GitHub"
+                      "SIP Web sempre com o módulo sip 8 oficial: nunca SNAPSHOT, beta ou VHP",
+                      "JBoss com o fuso fixo do Windows da máquina, sem horário de verão (ponto não perde nem ganha 1 hora)"
                   ]
 }
