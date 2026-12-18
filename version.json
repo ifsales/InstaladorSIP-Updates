@@ -1,13 +1,15 @@
 {
-    "versao":  "1.0.3",
-    "titulo":  "Instalador SIP 1.0.3",
+    "versao":  "1.0.4",
+    "titulo":  "Instalador SIP 1.0.4",
     "arquivo":  "InstaladorSIP.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.0.3/InstaladorSIP.exe",
-    "sha256":  "20ea13a2eeae2bb91cc3cba2cf6e14551791054db53e35f023e52a760cf62ffd",
-    "tamanho":  6445568,
+    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.0.4/InstaladorSIP.exe",
+    "sha256":  "5a7e45dcc122be934cb9b5a0b00a52f9873e3a5cb083a314cd08af6acc32a044",
+    "tamanho":  6453248,
     "data":  "2026-12-18",
     "descricao":  [
-                      "O instalador aparece na barra de tarefas do Windows",
-                      "SIP 7: corrigido o erro \"Uma solicitação de redirecionamento transformará uma conexão não segura em segura\" no download da Fiorilli"
+                      "SIP 7: não depende mais de dois arquivos que saíram do site da Fiorilli, nem tenta instalar outro Firebird",
+                      "Instalador Java: instalado em segundo plano, sem abrir a pergunta de atualização no meio da instalação",
+                      "Servidor da Fiorilli fora do ar: o SIP 7 e o SIP Web avisam antes de instalar, em vez de parar no meio",
+                      "SIP 7.5: não fica mais parado em \"Ativando POOL\""
                   ]
 }
