@@ -1,14 +1,14 @@
 {
-    "versao":  "1.3.0",
-    "titulo":  "Instalador SIP 1.3.0",
+    "versao":  "1.3.1",
+    "titulo":  "Instalador SIP 1.3.1",
     "arquivo":  "InstaladorSIP.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.3.0/InstaladorSIP.exe",
-    "sha256":  "56c8447c0096e81e103537939960b97ec8637cfd056ed90f25ef6f555e9d5aa3",
-    "tamanho":  7087104,
+    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.3.1/InstaladorSIP.exe",
+    "sha256":  "76bc9104978cfe56755cd989c9663ec69bceef85445f5d9fe53b53e54eea6a61",
+    "tamanho":  7088128,
     "data":  "2026-12-18",
     "descricao":  [
-                      "Mais de um SIP 7 no mesmo computador: agora dá para escolher a pasta (ex.: SIP_7_PM e SIP_7_CM)",
-                      "Cada SIP 7 tem o próprio banco e atalhos com o nome da entidade, sem mexer no que já existe",
-                      "Avisa antes de trocar o banco de um SIP 7 que já está em uso"
+                      "Corrigida a falha \"O SIP7.exe não chegou à pasta\" na instalação do SIP 7",
+                      "O baixador da Fiorilli, que abria no fim e disputava os mesmos arquivos, é fechado durante toda a etapa",
+                      "Arquivo preso por instantes não derruba mais a atualização: o instalador espera até 10 segundos"
                   ]
 }
