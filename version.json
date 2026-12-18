@@ -1,13 +1,12 @@
 {
-    "versao":  "1.0.1",
-    "titulo":  "Instalador SIP 1.0.1",
+    "versao":  "1.0.2",
+    "titulo":  "Instalador SIP 1.0.2",
     "arquivo":  "InstaladorSIP.exe",
-    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.0.1/InstaladorSIP.exe",
-    "sha256":  "b37e0cc3d0565e64caa3a32f5287cc954f395b412ad46a4873ee8a9b0cc00cbb",
-    "tamanho":  6445056,
+    "download":  "https://github.com/ifsales/InstaladorSIP-Updates/releases/download/v1.0.2/InstaladorSIP.exe",
+    "sha256":  "0a5d86d62843d09f431a18992c9c935fee0bf1bffd29eaf731f6bc8320677155",
+    "tamanho":  6445568,
     "data":  "2026-12-18",
     "descricao":  [
-                      "SIP Web sempre com o módulo sip 8 oficial: nunca SNAPSHOT, beta ou VHP",
-                      "JBoss com o fuso fixo do Windows da máquina, sem horário de verão (ponto não perde nem ganha 1 hora)"
+                      "SIP 7: corrigido o erro \"Uma solicitação de redirecionamento transformará uma conexão não segura em segura\" no download da Fiorilli"
                   ]
 }
